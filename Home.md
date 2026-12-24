@@ -31,5 +31,5 @@ ___
 ___
 
 ## TLDR
-RiverSweep V2.0: a low-cost twin-hull boat that funnels floating trash into a basket, steered by radio or sweeping on its own with GPS.
+RiverSweep V2.0: a low-cost twin-hull boat that guides floating trash to a collection area, steered by radio. It can be tracked using GPS.
 ___
