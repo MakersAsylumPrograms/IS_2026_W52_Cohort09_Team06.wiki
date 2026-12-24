@@ -3,11 +3,11 @@ Riversweep V2.0
 ___
 
 ## Problem Statement
-Floating plastic and waste pile up in rivers, village ponds and ghats, especially after festivals, and drift into fishermen's nets. Cleaning it up still mostly means people wading in or rowing out by hand, which is slow, unsafe and rarely done. Cheap DIY cleanup boats like Maker's Asylum's River Cleanup Boat v1.1 exist, but they hold only a few bottles, have unprotected electronics, reach only about 10 m over Bluetooth, and need someone steering them all the time. Communities need a low-cost cleanup boat they can build and run themselves, one that holds a useful amount of trash and works without constant supervision.
+Floating plastic and waste pile up in rivers, village ponds and ghats, especially after festivals, and drift into fishermen's nets. Cleaning it up still mostly means people wading in or rowing out by hand, which is slow, unsafe and rarely done. Cheap DIY cleanup boats like Maker's Asylum's River Cleanup Boat v1.1 exist, but they hold only a few bottles, have unprotected electronics, reach only about 10 m over Bluetooth, and need someone steering them all the time.
 ___
 
 ## Solution
-RiverSweep floats on two PVC hulls. As it moves, a V-shaped funnel at the front guides floating trash into a removable basket between them. It can be steered by long-range radio, or it can sweep an area by itself using GPS and come back when the basket is full or the battery is low. Tied in a current with the motors off, it works as a trash trap that uses no power.
+RiverSweep floats on two PVC hulls. As it moves, a parabola shaped at the front pushes/guides floating trash to a collection point near the user. It can be steered by long-range radio. The onboard GPS can be used to track the boat. 
 ___
 
 ## Additional Information
