@@ -1,4 +1,4 @@
-Day 1 – Diary Entry
+Day 2
 Day 1 had three sessions: wood stamp carving, soldering, and setting up our software and GitHub.
 
 Session 1: Wood Stamp Carving
